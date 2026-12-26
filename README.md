@@ -17,7 +17,7 @@ The Groundwater Isotopes of New Zealand database compiles groundwater
 isotope observations and provides associated national-scale groundwater
 isoscape products.
 
-[Groundwater database, metadata and code](./Groundwater/)
+[Groundwater isoscape, and database metadata](./Groundwater/)
 
 ## Publications and data access
 
