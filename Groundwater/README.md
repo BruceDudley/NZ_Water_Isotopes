@@ -27,12 +27,6 @@ The metadata provide an overview of the observational data underpinning the isos
 
 The underlying groundwater isotope observations were compiled from multiple sources. Information on accessing these data is provided in the accompanying documentation. Access may be subject to the conditions and permissions of the original data contributors.
 
-## Data considerations
-
-The underlying groundwater isotope observations span multiple sampling periods and data sources. The availability and precision of associated information, including sampling dates and bore depths, vary between wells.
-
-Sampling date ranges in the well metadata reflect the precision of the available source records. Where only a sampling year was available, an exact sampling date should not be inferred.
-
 ## Citation and acknowledgement
 
 Users should cite the associated publication when using the groundwater isotope isoscape or metadata.
